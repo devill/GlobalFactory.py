@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "specrec"
-version = "0.1.1"
-description = "SpecRec ObjectFactory dependency injection for Python"
+name = "globalfactory"
+version = "1.0.0"
+description = "Lightweight dependency injection for legacy code. Replace object instantiation with testable factories - Python implementation"
 authors = [
     {name = "Ivett Ördög", email = "contact@ivettordog.com"}
 ]
@@ -13,7 +13,7 @@ license = {file = "LICENSE.md"}
 readme = "README.md"
 requires-python = ">=3.8"
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/anthropics/specrec"
-Repository = "https://github.com/anthropics/specrec"
-Documentation = "https://docs.specrec.com"
+Homepage = "https://github.com/ivettordog/globalfactory"
+Repository = "https://github.com/ivettordog/globalfactory"
+Documentation = "https://github.com/ivettordog/globalfactory"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -52,7 +52,7 @@ testpaths = ["tests"]
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]
-addopts = "-v --cov=specrec --cov-report=term-missing"
+addopts = "-v --cov=globalfactory --cov-report=term-missing"
 
 [tool.black]
 line-length = 88

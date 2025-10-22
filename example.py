@@ -6,7 +6,7 @@ This shows how to migrate legacy code to use the ObjectFactory pattern
 and how to write testable code with minimal changes.
 """
 
-from specrec import create, set_one, context
+from globalfactory import create, set_one, context
 from tests.test_examples.email_service import EmailService, SqlRepository
 from tests.test_examples.mock_services import MockEmailService, StubRepository
 

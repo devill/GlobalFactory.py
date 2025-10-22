@@ -1,7 +1,7 @@
 """Mock services for testing test double injection."""
 
 from typing import List
-from specrec.interfaces import ConstructorParameterInfo, IConstructorCalledWith
+from globalfactory.interfaces import ConstructorParameterInfo, IConstructorCalledWith
 
 
 class MockEmailService:

@@ -1,7 +1,7 @@
 """Example classes for testing ObjectFactory functionality."""
 
 from typing import List, Optional
-from specrec.interfaces import ConstructorParameterInfo, IConstructorCalledWith, IObjectWithId
+from globalfactory.interfaces import ConstructorParameterInfo, IConstructorCalledWith, IObjectWithId
 
 
 class IEmailService:

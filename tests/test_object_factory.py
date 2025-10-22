@@ -7,7 +7,7 @@ from uuid import UUID
 
 import pytest
 
-from specrec import (
+from globalfactory import (
     ObjectFactory,
     clear_all,
     clear_one,
@@ -21,7 +21,7 @@ from specrec import (
     set_always,
     set_one,
 )
-from specrec.interfaces import ConstructorParameterInfo
+from globalfactory.interfaces import ConstructorParameterInfo
 
 from .test_examples.email_service import (
     EmailService,
