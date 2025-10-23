@@ -7,7 +7,7 @@ from uuid import UUID
 
 import pytest
 
-from globalfactory import (
+from global_object_factory import (
     ObjectFactory,
     clear_all,
     clear_one,
@@ -21,7 +21,7 @@ from globalfactory import (
     set_always,
     set_one,
 )
-from globalfactory.interfaces import ConstructorParameterInfo
+from global_object_factory.interfaces import ConstructorParameterInfo
 
 from .test_examples.email_service import (
     EmailService,

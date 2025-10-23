@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "globalfactory"
+name = "global-object-factory"
 version = "1.0.0"
-description = "Lightweight dependency injection for legacy code. Replace object instantiation with testable factories - Python implementation"
+description = "Global Object Factory for Python - Lightweight dependency injection for legacy code"
 authors = [
     {name = "Ivett Ördög", email = "contact@ivettordog.com"}
 ]
@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ivettordog/globalfactory"
-Repository = "https://github.com/ivettordog/globalfactory"
-Documentation = "https://github.com/ivettordog/globalfactory"
+Homepage = "https://github.com/ivettordog/global-object-factory"
+Repository = "https://github.com/ivettordog/global-object-factory"
+Documentation = "https://github.com/ivettordog/global-object-factory"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -52,7 +52,7 @@ testpaths = ["tests"]
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]
-addopts = "-v --cov=globalfactory --cov-report=term-missing"
+addopts = "-v --cov=global_object_factory --cov-report=term-missing"
 
 [tool.black]
 line-length = 88

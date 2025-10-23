@@ -1,11 +1,11 @@
-# GlobalFactory for Python
+# Global Object Factory for Python
 
 **Lightweight dependency injection for legacy code. Replace object instantiation with testable factories.**
 
 ## Installation
 
 ```bash
-pip install globalfactory
+pip install global-object-factory
 ```
 
 ## Breaking Hard Dependencies
@@ -30,7 +30,7 @@ class UserService:
 Replace `new` with `create()`:
 
 ```python
-from globalfactory import create
+from global_object_factory import create
 
 class UserService:
     def process_user(self, user_id):
@@ -45,7 +45,7 @@ class UserService:
 ### Basic Test Setup
 
 ```python
-from globalfactory import create, set_one, context
+from global_object_factory import create, set_one, context
 
 def test_user_service():
     # Create test double
@@ -66,7 +66,7 @@ def test_user_service():
 ### Persistent Test Doubles
 
 ```python
-from globalfactory import set_always, clear_one
+from global_object_factory import set_always, clear_one
 
 def test_multiple_calls():
     mock_repo = MockSqlRepository()
@@ -97,7 +97,7 @@ def test_multiple_calls():
 #### Custom Factory Instance
 
 ```python
-from globalfactory import ObjectFactory
+from global_object_factory import ObjectFactory
 
 # Create dedicated factory
 api_factory = ObjectFactory()
@@ -108,7 +108,7 @@ service = create_api_service("https://api.example.com")
 #### Constructor Parameter Tracking
 
 ```python
-from globalfactory.interfaces import IConstructorCalledWith, ConstructorParameterInfo
+from global_object_factory.interfaces import IConstructorCalledWith, ConstructorParameterInfo
 from typing import List
 
 class TrackedService(IConstructorCalledWith):
@@ -129,7 +129,7 @@ print(service.constructor_params[0].value)  # "localhost"
 #### Object Registration
 
 ```python
-from globalfactory import register_object, get_registered_object
+from global_object_factory import register_object, get_registered_object
 
 config = DatabaseConfig()
 object_id = register_object(config, "db-config")
