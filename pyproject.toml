@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "global-object-factory"
-version = "1.0.0"
+version = "1.0.1"
 description = "Global Object Factory for Python - Lightweight dependency injection for legacy code"
 authors = [
     {name = "Ivett Ördög", email = "contact@ivettordog.com"}
@@ -22,9 +22,7 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
 ]
-dependencies = [
-    "typing-extensions>=4.0.0; python_version<'3.10'",
-]
+dependencies = []
 
 [project.optional-dependencies]
 test = [

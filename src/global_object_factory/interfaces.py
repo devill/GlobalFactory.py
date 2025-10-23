@@ -1,7 +1,6 @@
 """Protocol definitions for SpecRec ObjectFactory."""
 
-from typing import Any, List, Protocol, runtime_checkable
-from typing_extensions import TypedDict
+from typing import Any, List, Protocol, TypedDict, runtime_checkable
 
 
 class ConstructorParameterInfo(TypedDict):
